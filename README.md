@@ -2,12 +2,9 @@
 <h3 align="center">Cloud & DevOps Engineer | Infrastructure as Code & Automation Specialist</h3>
 
 <p align="center">
-  <a href="https://gondaldigitalagency.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://github.io" target="_blank">
-    <img src="https://shields.io" />
-  </a>
+  🌐 <a href="https://gondaldigitalagency.com" target="_blank"><b>Gondal Digital Agency</b></a> &nbsp;|&nbsp;
+  💼 <a href="https://github.io" target="_blank"><b>DevOps Portfolio</b></a> &nbsp;|&nbsp;
+  📧 <a href="mailto:sherazgondal5212@gmail.com"><b>sherazgondal5212@gmail.com</b></a>
 </p>
 
 ---
@@ -22,27 +19,13 @@
 
 ### 🛠️ Tech Stack & Tools
 
-**Cloud & Infrastructure as Code**
-![AWS](https://shields.io)
-![Terraform](https://shields.io)
-![Ansible](https://shields.io)
-
-**Containers & Orchestration**
-![Docker](https://shields.io)
-![Kubernetes](https://shields.io)
-
-**OS, Scripting & CI/CD**
-![Linux](https://shields.io)
-![Bash](https://shields.io)
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub Actions](https://shields.io)
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://vercel.app" height="165" />
+  <img src="https://skillicons.dev" />
 </p>
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud & IaC** | Amazon Web Services (AWS), Terraform, Ansible |
+| **Containers** | Docker, Docker Compose, Kubernetes, Amazon ECR |
+| **OS & Scripting** | Linux (Amazon Linux, Ubuntu), Bash, Python |
+| **CI/CD & VCS** | Git, GitHub Actions, GitLab, Bitbucket |
