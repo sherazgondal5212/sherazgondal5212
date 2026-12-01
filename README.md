@@ -3,7 +3,7 @@
 
 <p align="center">
   🌐 <a href="https://gondaldigitalagency.com" target="_blank"><b>Gondal Digital Agency</b></a> &nbsp;|&nbsp;
-  💼 <a href="https:sherazgobdal5212//github.io" target="_blank"><b>DevOps Portfolio</b></a> &nbsp;|&nbsp;
+  💼 <a href="https:sherazgondal5212//github.io" target="_blank"><b>DevOps Portfolio</b></a> &nbsp;|&nbsp;
   📧 <a href="mailto:sherazgondal5212@gmail.com"><b>sherazgondal5212@gmail.com</b></a>
 </p>
 
