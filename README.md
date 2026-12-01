@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Muhammad Sheraz Gondal</h1>
+<h3 align="center">Cloud & DevOps Engineer | Infrastructure as Code & Automation Specialist</h3>
 
-<!--
-**sherazgondal5212/sherazgondal5212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://gondaldigitalagency.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://github.io" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- ☁️ **Cloud & DevOps Engineer** specializing in secure, scalable, and cost-optimized **AWS** infrastructure.
+- 🛠️ Hands-on expertise in **Terraform (IaC), Docker, Kubernetes, Ansible, and CI/CD pipelines**.
+- 🔒 Focused on **DevSecOps best practices** (IAM least-privilege, SSM over SSH, private subnets, encrypted storage, and S3 native state locking).
+- 🏢 Founder at **[Gondal Digital Agency](https://gondaldigitalagency.com)**, delivering end-to-end cloud & IT solutions.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Cloud & Infrastructure as Code**
+![AWS](https://shields.io)
+![Terraform](https://shields.io)
+![Ansible](https://shields.io)
+
+**Containers & Orchestration**
+![Docker](https://shields.io)
+![Kubernetes](https://shields.io)
+
+**OS, Scripting & CI/CD**
+![Linux](https://shields.io)
+![Bash](https://shields.io)
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub Actions](https://shields.io)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://vercel.app" height="165" />
+  <img src="https://vercel.app" height="165" />
+</p>
